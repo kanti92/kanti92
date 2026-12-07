@@ -8,4 +8,4 @@ ML scientist with a PhD in deep learning and 8 years building predictive models 
 
 **Stack:** Python, PyTorch, TensorFlow/Keras, scikit-learn, Pandas, SQL, AWS, Git, Linux, Slurm.
 
-[LinkedIn](https://www.linkedin.com/in/carlescantero)
+[LinkedIn](https://www.linkedin.com/in/carlescantero) · [ORCID](https://orcid.org/0000-0003-2073-782X)
