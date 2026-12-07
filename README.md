@@ -1,6 +1,6 @@
 ## Hi, I'm Carles 👋
 
-ML scientist with a PhD in deep learning and 8 years building predictive models on large datasets, in research and in industry. I work on computer vision, generative modeling and time series: dense prediction on image sequences, denoising and inpainting with diffusion models, vision transformers and U-Nets, and positive-unlabelled learning on millions of tabular records.
+ML scientist with a PhD in deep learning, building predictive models on large datasets in research and in industry. I work on computer vision, generative modeling and time series: dense prediction on image sequences, denoising and inpainting with diffusion models, vision transformers and U-Nets, and positive-unlabelled learning on millions of tabular records.
 
 **Featured project**
 
