@@ -14,8 +14,8 @@ I'm an ML scientist with a PhD in deep learning. I build predictive models on la
 
 **Supervision and hackathons**
 
-- EIDC toolkit, a Python package to download the challenge data and to submit, evaluate and rank algorithms, by Elena Muolo (master's project I supervised at the University of Geneva, 2026).
-- AstroHackWeek 2022 (MPIA Heidelberg), VAEs and diffusion models to generate VLT/SPHERE frames, with Omer Rochman.
+- EIDC toolkit, a Python package to download the challenge data and to submit, evaluate and rank algorithms, by [Elena Muolo](https://github.com/ellymuolo-gif) (master's project I supervised at the University of Geneva, 2026).
+- AstroHackWeek 2022 (MPIA Heidelberg), VAEs and diffusion models to generate VLT/SPHERE frames, with [Omer Rochman](https://github.com/OmerRochman).
 
 **Stack:** Python, PyTorch, TensorFlow/Keras, scikit-learn, Pandas, SQL, AWS, Git, Linux, Slurm.
 
