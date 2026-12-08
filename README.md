@@ -10,7 +10,7 @@ I'm an ML scientist with a PhD in deep learning. I build predictive models on la
 **Open-source contributions**
 
 - [VIP](https://github.com/vortex-exoplanet/VIP), the reference Python package for high-contrast imaging. Contributor to its development and tests, co-author of its [JOSS paper](https://doi.org/10.21105/joss.04774) (2023).
-- [Exoplanet Imaging Data Challenge](https://github.com/exoplanet-imaging-challenge/phase2), the community benchmark of post-processing algorithms. Co-built the automated evaluation and ranking of the submitted algorithms.
+- [Exoplanet Imaging Data Challenge](https://exoplanet-imaging-challenge.github.io/), the community benchmark of post-processing algorithms. Co-built the automated evaluation and ranking of the submitted algorithms ([phase 2 package](https://github.com/exoplanet-imaging-challenge/phase2)).
 
 **Supervision, training and hackathons**
 
