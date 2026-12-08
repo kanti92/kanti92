@@ -12,10 +12,11 @@ I'm an ML scientist with a PhD in deep learning. I build predictive models on la
 - [VIP](https://github.com/vortex-exoplanet/VIP), the reference Python package for high-contrast imaging. Contributor to its development and tests, co-author of its [JOSS paper](https://doi.org/10.21105/joss.04774) (2023).
 - [Exoplanet Imaging Data Challenge](https://github.com/exoplanet-imaging-challenge/phase2), the community benchmark of post-processing algorithms. Co-built the automated evaluation and ranking of the submitted algorithms.
 
-**Supervision and hackathons**
+**Supervision, training and hackathons**
 
 - EIDC toolkit, a Python package to download the challenge data and to submit, evaluate and rank algorithms, by [Elena Muolo](https://github.com/ellymuolo-gif) (master's project I supervised at the University of Geneva, 2026).
 - AstroHackWeek 2022 (MPIA Heidelberg), VAEs and diffusion models to generate VLT/SPHERE frames, with [Omer Rochman](https://github.com/OmerRochman).
+- Trained in deep learning and advanced machine learning with Gilles Louppe's [INFO8010](https://github.com/glouppe/info8010-deep-learning) and [INFO8004](https://github.com/glouppe/info8004-advanced-machine-learning) courses at ULiège during my PhD.
 
 **Stack:** Python, PyTorch, TensorFlow/Keras, scikit-learn, Pandas, SQL, AWS, Git, Linux, Slurm.
 
