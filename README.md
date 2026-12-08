@@ -5,7 +5,7 @@ I'm an ML scientist with a PhD in deep learning. I build predictive models on la
 **Projects**
 
 - [NA-SODINN](https://github.com/kanti92/NA-SODINN), my noise-adaptive ConvLSTM detector for point sources in image sequences, with calibrated F1-score decision thresholds and completeness curves, in TensorFlow/Keras and PyTorch. Trained to spot the faint image signature of a planet in telescope image sequences, it ranked top two in the [Exoplanet Imaging Data Challenge](https://exoplanet-imaging-challenge.github.io/) and, applied to a survey of 150 stars, it recovered the signatures of all the known companions and flagged 13 new exoplanet candidates ([A&A 2023](https://doi.org/10.1051/0004-6361/202346085), [A&A 2026](https://doi.org/10.1051/0004-6361/202660463)).
-- **SpeckleNet**, a deep learning framework for PSF subtraction in VLT/SPHERE data (masked autoencoders, U-Nets, VAEs and diffusion models, with test-time training on GPU clusters), which I lead with an international team. Public release in preparation. The idea and the first results were presented in talks at In the Spirit of Lyot 6 (Caltech, February 2026, [video](https://www.youtube.com/watch?v=DTm-stt0hEs)) and at On the shoulders of giants (Turin, March 2026).
+- **SpeckleNet**, a deep learning framework for PSF subtraction in VLT/SPHERE data (masked autoencoders, U-Nets, VAEs and diffusion models, with test-time training on GPU clusters), which I lead with an international team. Public release in preparation. The idea and the first results were presented in talks at two conferences, In the Spirit of Lyot 6 (Caltech, February 2026, [video](https://www.youtube.com/watch?v=DTm-stt0hEs)) and On the shoulders of giants (Turin, March 2026).
 
 **Open-source contributions**
 
