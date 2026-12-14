@@ -2,8 +2,6 @@
 
 I'm an ML scientist with a PhD in deep learning. I build predictive models on large datasets, in research and in industry, and I mostly work on computer vision, generative modeling and time series. Lately that means dense prediction on image sequences, denoising and inpainting with diffusion models, vision transformers and U-Nets, and positive-unlabelled learning on millions of tabular records.
 
-The projects below are the ones whose code is public. Industry work and earlier projects, whose code belongs to the companies and institutions involved, are summarised further down and in my CV.
-
 **Main projects**
 
 - **Self-supervised inpainting of structured noise.** [SpeckleNet](https://github.com/kanti92/SpeckleNet-core) is a deep-learning framework in which U-Nets, masked autoencoders and diffusion models learn the structured noise of thousands of telescope image sequences by inpainting, so that a faint signal they cannot predict is left in the reconstruction error, with test-time training on every new sequence. On more than 30 held-out observations it outperforms the standard method of the field. Presented at In the Spirit of Lyot 6 (Caltech, 2026, [video](https://www.youtube.com/watch?v=DTm-stt0hEs)) and On the shoulders of giants (Turin, 2026, [abstract](https://indico.ict.inaf.it/event/3326/contributions/25209/)).
