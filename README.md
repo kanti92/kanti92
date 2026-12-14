@@ -2,6 +2,8 @@
 
 I'm an ML scientist with a PhD in deep learning. I build predictive models on large datasets, in research and in industry, and I mostly work on computer vision, generative modeling and time series. Lately that means dense prediction on image sequences, denoising and inpainting with diffusion models, vision transformers and U-Nets, and positive-unlabelled learning on millions of tabular records.
 
+The projects below are the ones whose code is public. Industry work and earlier projects, whose code belongs to the companies and institutions involved, are summarised further down and in my CV.
+
 **Main projects**
 
 - **Self-supervised inpainting of structured noise.** [SpeckleNet](https://github.com/kanti92/SpeckleNet-core) is a deep-learning framework in which U-Nets, masked autoencoders and diffusion models learn the structured noise of thousands of telescope image sequences by inpainting, so that a faint signal they cannot predict is left in the reconstruction error, with test-time training on every new sequence. On more than 30 held-out observations it outperforms the standard method of the field. Presented at In the Spirit of Lyot 6 (Caltech, 2026, [video](https://www.youtube.com/watch?v=DTm-stt0hEs)) and On the shoulders of giants (Turin, 2026, [abstract](https://indico.ict.inaf.it/event/3326/contributions/25209/)).
@@ -13,6 +15,12 @@ I'm an ML scientist with a PhD in deep learning. I build predictive models on la
 **Smaller projects**
 
 - [GaiaDR4-epoch-flags](https://github.com/kanti92/GaiaDR4-epoch-flags), data-quality analysis of the Gaia epoch astrometry, the stage before the orbit vetting. Which processing flags come with which gates, window classes and CCD columns, how many measurements of each star a flag whitelist keeps as a function of brightness, and which transits are recorded twice. pandas on tables of hundreds of millions of rows, with tests and CI.
+
+**Other machine-learning work (code not public)**
+
+- **Data science in insurance** (RAONA, Barcelona, 2019). Fraud detection and cross-selling models (bagging and boosting) on millions of insurance records, trained and deployed on AWS. Clustering, variational autoencoders and NLP on ten years of customer call logs to categorise enquiries automatically.
+
+- **Unsupervised learning at the European Space Agency** (Madrid, 2018). Density-based clustering of Gaia data to study star-forming regions, with 166 new candidate members (+50 % over previous catalogues).
 
 **Open-source contributions**
 
