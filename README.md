@@ -30,6 +30,4 @@ I'm an ML scientist with a PhD in deep learning. I build predictive models on la
 
 **Stack:** Python, PyTorch, TensorFlow/Keras, scikit-learn, Pandas, SQL, AWS, Git, Linux, Slurm.
 
-**Open to machine-learning roles in computer vision and generative modelling.**
-
 [LinkedIn](https://www.linkedin.com/in/carlescantero) · [ORCID](https://orcid.org/0000-0003-2073-782X)
