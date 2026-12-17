@@ -1,6 +1,6 @@
 ## Hi, I am Carles 👋
 
-I'm an ML scientist with a PhD in deep learning. I build predictive models on large datasets, in research and in industry, and I mostly work on computer vision, generative modeling and time series. Lately that means dense prediction on image sequences, denoising and inpainting with diffusion models, vision transformers and U-Nets, and positive-unlabelled learning on millions of tabular records.
+I’m a machine learning scientist at the University of Geneva. I build computer vision models that detect faint signals in noisy image sequences. My work combines self-supervised learning, generative modelling and statistical detection.
 
 **Main projects**
 
