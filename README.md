@@ -12,11 +12,6 @@ I’m a machine learning scientist with a PhD in deep learning and experience ac
 
 - **Large scale data quality analysis.** [GaiaDR4-epoch-flags](https://github.com/kanti92/GaiaDR4-epoch-flags), data-quality analysis of the Gaia epoch astrometry, the stage before the orbit vetting. Which processing flags come with which gates, window classes and CCD columns, how many measurements of each star a flag whitelist keeps as a function of brightness, and which transits are recorded twice. pandas on tables of hundreds of millions of rows, with tests and CI.
 
-**Other machine-learning work (code not public)**
-
-- **Data science in insurance** (RAONA, Barcelona, 2019). Fraud detection and cross-selling models (bagging and boosting) on millions of insurance records, trained and deployed on AWS. Clustering, variational autoencoders and NLP on ten years of customer call logs to categorise enquiries automatically.
-
-- **Unsupervised learning at the European Space Agency** (Madrid, 2018). Density-based clustering of Gaia data to study star-forming regions, with 166 new candidate members (+50 % over previous catalogues).
 
 **Open-source contributions**
 
