@@ -15,9 +15,9 @@ I’m a machine learning scientist with a PhD in deep learning and experience ac
 
 **Open-source contributions**
 
-- **Vortex Imaging Processing Package (VIP).** [VIP](https://github.com/vortex-exoplanet/VIP), the reference Python package for high-contrast imaging. Contributor to its development and tests, co-author of its [JOSS paper](https://doi.org/10.21105/joss.04774) (2023).
+- **Vortex Image Processing (VIP).** I contributed to this [Python library for high-contrast imaging](https://github.com/vortex-exoplanet/VIP) by [implementing and testing `mask_roi`](https://github.com/vortex-exoplanet/VIP/pull/534), a function that selects reference pixels for noise modelling while excluding the region around a potential planet. I also co-authored the [2023 JOSS paper](https://doi.org/10.21105/joss.04774).
 
-- **Exoplanet Imaging Data Challenge (EIDC).** [Exoplanet Imaging Data Challenge](https://exoplanet-imaging-challenge.github.io/), the community benchmark of post-processing algorithms. Co-built the automated evaluation and ranking of the submitted algorithms ([phase 2 package](https://github.com/exoplanet-imaging-challenge/phase2)).
+- **Exoplanet Imaging Data Challenge (EIDC).** I co-developed the [Phase 2 evaluation pipeline](https://github.com/exoplanet-imaging-challenge/phase2) that automatically scores and ranks submissions to this community benchmark for exoplanet detection. I built tools to [generate mock submissions](https://github.com/exoplanet-imaging-challenge/phase2/pull/1) and [visualise scores](https://github.com/exoplanet-imaging-challenge/phase2/pull/2), and enabled concurrent evaluations without file conflicts.
 
 **Supervision, training and hackathons**
 
