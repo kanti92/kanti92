@@ -2,7 +2,7 @@
 
 I’m a machine learning scientist at the University of Geneva. I build computer vision models that detect faint signals in noisy image sequences. My work combines self-supervised learning, generative modelling and statistical detection.
 
-**Main projects**
+**Projects**
 
 - **Self-supervised inpainting of structured noise.** I developed [SpeckleNet](https://github.com/kanti92/SpeckleNet-core), a Python pipeline with which I trained and evaluated U-Nets, masked autoencoders and diffusion models in PyTorch to reconstruct structured noise in thousands of telescope image sequences with the aim to directly image exoplanets. The models adapt to each new sequence at test time. In preliminary tests on held-out observations, SpeckleNet reached deeper detection limits than standard methods. Presented at In the Spirit of Lyot 6 (Caltech, 2026, [video](https://www.youtube.com/watch?v=DTm-stt0hEs)) and On the shoulders of giants (Turin, 2026, [abstract](https://indico.ict.inaf.it/event/3326/contributions/25209/)).
 
@@ -10,9 +10,7 @@ I’m a machine learning scientist at the University of Geneva. I build computer
 
 - **Positive-unlabelled learning on a catalogue of Gaia space mission orbits.** [GaiaDR4-orbit-vetting](https://github.com/kanti92/GaiaDR4-orbit-vetting), developed within the Gaia DPAC consortium. Gaia Data Release 4 publishes hundreds of thousands of orbits fitted to the wobble of stars caused by unseen companions, a fraction of them spurious, with only a few hundred confirmed real orbits and a few tens of confirmed spurious ones as labels. I classify them with positive-unlabelled learning, bagging ensembles of gradient-boosted trees and random forests, validated on held-out labels of both classes, with calibrated probabilities and SHAP checks against the selection bias of the surveys. Code and method only, the data and results stay with the consortium.
 
-**Smaller projects**
-
-- [GaiaDR4-epoch-flags](https://github.com/kanti92/GaiaDR4-epoch-flags), data-quality analysis of the Gaia epoch astrometry, the stage before the orbit vetting. Which processing flags come with which gates, window classes and CCD columns, how many measurements of each star a flag whitelist keeps as a function of brightness, and which transits are recorded twice. pandas on tables of hundreds of millions of rows, with tests and CI.
+- **Large scale data quality analysis.** [GaiaDR4-epoch-flags](https://github.com/kanti92/GaiaDR4-epoch-flags), data-quality analysis of the Gaia epoch astrometry, the stage before the orbit vetting. Which processing flags come with which gates, window classes and CCD columns, how many measurements of each star a flag whitelist keeps as a function of brightness, and which transits are recorded twice. pandas on tables of hundreds of millions of rows, with tests and CI.
 
 **Other machine-learning work (code not public)**
 
