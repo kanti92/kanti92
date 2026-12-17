@@ -1,6 +1,6 @@
 ## Hi, I am Carles 👋
 
-I’m a machine learning scientist with a PhD in deep learning and experience across research and industry. My work spans computer vision, generative modelling and computational science. I develop machine learning methods for large-scale, high-dimensional datasets, from designing neural network architectures and training objectives to building data pipelines, benchmarking models and developing open-source scientific software. Below you’ll find a selection of my projects, along with their source code, detailed documentation explaining how the methods work, and practical examples of how to use them.
+I am a machine learning scientist with a PhD in deep learning and experience across research and industry. My work spans computer vision, generative modelling and computational science. I develop machine learning methods for large-scale, high-dimensional datasets, from designing neural network architectures and training objectives to building data pipelines, benchmarking models and developing open-source scientific software. Below you will find a selection of my projects, along with their source code, detailed documentation explaining how the methods work, and practical examples of how to use them.
 
 **Projects**
 
