@@ -1,6 +1,6 @@
 ## Hi, I am Carles 👋
 
-I’m a machine learning scientist at the University of Geneva. I build computer vision models that detect faint signals in noisy image sequences. My work combines self-supervised learning, generative modelling and statistical detection.
+I’m a machine learning scientist with a PhD in deep learning and experience across research and industry. My work spans computer vision, generative modelling and computational science. I develop machine learning methods for large-scale, high-dimensional datasets, from designing neural network architectures and training objectives to building data pipelines, benchmarking models and developing open-source scientific software.
 
 **Projects**
 
